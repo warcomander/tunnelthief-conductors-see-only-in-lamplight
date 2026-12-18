@@ -1,3 +1,6 @@
+// TUNNELTHIEF entrypoint: hands the night-train stealth game in game/ plus its
+// four screenshots to the grader and writes the dossier the judge reads.
+// Conductors see only in lamplight; tunnels shrink their cones to lanterns.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
